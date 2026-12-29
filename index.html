@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>前端基础复习 · 错题集</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <h1>前端基础复习</h1>
+      <p class="sub">TypeScript 基础 · HTML &amp; CSS · 共 180 题</p>
+    </div>
+    <div class="top-actions">
+      <button class="btn ghost" data-action="open-wrong">错题集 <span class="badge" id="wrong-count">0</span></button>
+      <button class="btn ghost" data-action="restart">重新开始</button>
+    </div>
+  </header>
+
+  <main id="root"></main>
+
+  <footer class="disclaimer" id="disclaimer">
+    <p>免责声明：本页面为个人课程复习整理，题目与解析仅供学习参考，不保证与考试原题、评分标准完全一致；如有出入请以教材、课堂讲授和任课老师的要求为准。</p>
+    <p>答题记录与错题集只保存在本机浏览器（localStorage），清除浏览器数据或更换设备后会丢失。</p>
+  </footer>
+</div>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
